@@ -1,0 +1,26 @@
+{
+ "added": 4,
+ "total": 12,
+ "sources": {
+  "hero": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  },
+  "v2ko": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  },
+  "v2ja": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  },
+  "v2id": {
+   "status": "ok",
+   "parsed": 10,
+   "mode": "full"
+  }
+ }
+}

@@ -1,0 +1,554 @@
+{
+ "name": "awesome-qwen-image-prompts",
+ "model": "Alibaba Qwen-Image 3.0 / 2.1",
+ "updated_at": "2026-12-21",
+ "count": 12,
+ "sources": [
+  {
+   "id": "hero",
+   "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "85-star Qwen-Image 3.0 prompts"
+  },
+  {
+   "id": "v2ko",
+   "repo": "apimartd/qwen-image-2.0-prompts-ko",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Qwen-Image 2.0 tested recipes (KO)"
+  },
+  {
+   "id": "v2ja",
+   "repo": "apimartcz9/qwen-image-2.0-prompts-ja",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Qwen-Image 2.0 tested recipes (JA)"
+  },
+  {
+   "id": "v2id",
+   "repo": "yoocjl5x6-i7gc/qwen-image-2-prompts-id",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Qwen-Image 2.0 tested recipes (ID)"
+  }
+ ],
+ "source_counts": {
+  "hero": {
+   "full": 9,
+   "link-only": 0
+  },
+  "v2id": {
+   "full": 2,
+   "link-only": 0
+  },
+  "v2ja": {
+   "full": 1,
+   "link-only": 0
+  }
+ },
+ "cases": [
+  {
+   "id": "03918635d9",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:09c144392515768f",
+    "t:87497e9a9e0b9ff9",
+    "t:91a55b1f185fe8d2",
+    "t:9ab975c1f9799fb1",
+    "t:aad1b1285ae88311"
+   ],
+   "mode": "full",
+   "prompt": "Editorial fashion portrait of a model in an oversized ivory wool coat, seamless light grey studio backdrop, crisp high key lighting, medium format detail, calm expression",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "05-fashion-editorial-studio",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": "3:4",
+   "category": "人像 / 角色",
+   "also_in": [
+    {
+     "source": "v2id",
+     "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/prompts.json"
+    },
+    {
+     "source": "v2ja",
+     "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "066a76cc65",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:036e01344ac24280",
+    "t:5b7c5c956897e73e",
+    "t:8ba96e02058a4d1c",
+    "t:d98b71cf9f39e9a8",
+    "t:dcc810c8f072d3b2"
+   ],
+   "mode": "full",
+   "prompt": "Minimalist concrete villa on a cliff at dusk, warm interior light, infinity pool reflecting a violet sky, architectural photography, 24mm perspective, ultra sharp",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "04-architectural-dusk",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "v2id",
+     "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/prompts.json"
+    },
+    {
+     "source": "v2ja",
+     "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "0988b93125",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f17111b13cd39706",
+    "t:0f028015fb77d286",
+    "t:78bd179534a65998",
+    "t:a05123f7933be47e",
+    "t:df60b4a7fc0711e2"
+   ],
+   "mode": "full",
+   "prompt": "Layered paper cut illustration of a mountain lake at sunrise, five depth layers, soft pastel palette, subtle drop shadows, art print composition, clean vector edges",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "06-illustration-layered-paper",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": "1:1",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "v2id",
+     "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/prompts.json"
+    },
+    {
+     "source": "v2ja",
+     "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "3939c2d5a3",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:545ec616915d7945",
+    "t:03f9ec5101518173",
+    "t:4196131796e8ebc8",
+    "t:9b37006a4f622043",
+    "t:c83cbb15484c4554"
+   ],
+   "mode": "full",
+   "prompt": "Flat vector dashboard panel showing three gauge dials and abstract latency curves, muted blue and sand palette, generous white space, crisp geometric cards, no placeholder text",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "07-infographic-dashboard",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "海报 / 设计",
+   "also_in": [
+    {
+     "source": "v2id",
+     "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/prompts.json"
+    },
+    {
+     "source": "v2ja",
+     "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "6072fd12dd",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:90fdab43cee16103",
+    "t:1a7801e128243dde"
+   ],
+   "mode": "full",
+   "prompt": "README.md              gallery, prompt structure and FAQ\nPROMPTS.md             every recipe in one table\ndata/prompts.json      machine-readable recipes with per-unit cost\nexamples/run_recipes.py  batch runner (dry-run safe for CI)\ntools/check_links.py   attribution guard\nassets/                example renders via the APIMart image API (JPEG)",
+   "source": {
+    "id": "v2id",
+    "repo": "yoocjl5x6-i7gc/qwen-image-2-prompts-id",
+    "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Repository map",
+   "title_zh": "Repository map",
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "91daca06c2",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:8168b1ab843ecb70",
+    "t:45c0d5bbe6fccf06",
+    "t:856248960fb7fa85"
+   ],
+   "mode": "full",
+   "prompt": "import os, time, requests\n\nBASE = \"https://api.apimart.ai/v1\"\nHEADERS = {\"Authorization\": f\"Bearer {os.environ['APIMART_API_KEY']}\", \"Content-Type\": \"application/json\"}\n\ncreated = requests.post(f\"{BASE}/images/generations\", headers=HEADERS, timeout=60, json={\n    \"model\": \"qwen-image-2.0\", \"prompt\": \"A bamboo forest at sunrise, slow push-in\",\n}).json()\ntask_id = created[\"data\"][\"id\"]\n\nwhile True:\n    task = requests.get(f\"{BASE}/tasks/{task_id}\", headers=HEADERS, timeout=60).json()[\"data\"]\n    if task[\"status\"] in (\"completed\", \"failed\"):\n        break\n    time.sleep(5)\nprint(task.get(\"cost\"), task[\"result\"][\"images\"][0][\"url\"])",
+   "source": {
+    "id": "v2ja",
+    "repo": "apimartcz9/qwen-image-2.0-prompts-ja",
+    "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Quickstart",
+   "title_zh": "Quickstart",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/README.md"
+    }
+   ]
+  },
+  {
+   "id": "a8e643436e",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f2a04bc1216df40b",
+    "t:350a05716484ae20"
+   ],
+   "mode": "full",
+   "prompt": "curl --request POST --url https://api.apimart.ai/v1/images/generations \\\n  --header \"Authorization: Bearer $APIMART_API_KEY\" --header 'Content-Type: application/json' \\\n  -d '{\"model\":\"qwen-image-2.0\",\"prompt\":\"<paste a prompt>\",\"size\":\"1:1\",\"resolution\":\"1K\"}'",
+   "source": {
+    "id": "v2id",
+    "repo": "yoocjl5x6-i7gc/qwen-image-2-prompts-id",
+    "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Run a recipe yourself",
+   "title_zh": "Run a recipe yourself",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "ab8954fefa",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:3599581fe294b087",
+    "t:32ae1472fb0178c0",
+    "t:5e8fa0b7ce2885aa",
+    "t:6a1cafb1e2dadcef",
+    "t:ad95b447e959e828"
+   ],
+   "mode": "full",
+   "prompt": "Rain soaked Kyoto alley at night, paper lantern reflections on wet stone, a lone figure with a transparent umbrella walking away, cinematic 35mm still, shallow depth of field, film grain",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "03-cinematic-street-rain",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "电影 / 剧情",
+   "also_in": [
+    {
+     "source": "v2id",
+     "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/prompts.json"
+    },
+    {
+     "source": "v2ja",
+     "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "b412314d1e",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f22138b1b0df0e5e",
+    "t:98d0fa88a3b8f157",
+    "t:db16b043b9067c9a",
+    "t:dbe03e89c8025b65",
+    "t:e2751feccc2e9862"
+   ],
+   "mode": "full",
+   "prompt": "Studio hero shot of a frosted glass perfume bottle on a wet black stone slab, single softbox from the left, faint mist, deep charcoal background, crisp label text, commercial product photography",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "01-product-hero-perfume",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": "1:1",
+   "category": "广告 / 商业",
+   "also_in": [
+    {
+     "source": "v2id",
+     "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/prompts.json"
+    },
+    {
+     "source": "v2ja",
+     "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "b9a9a4da92",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:e8a664c1d53815e2",
+    "t:71e4ebaa4d9e00bf"
+   ],
+   "mode": "full",
+   "prompt": "import os, time, requests\n\nBASE = \"https://api.apimart.ai/v1\"\nHEADERS = {\"Authorization\": f\"Bearer {os.environ['APIMART_API_KEY']}\", \"Content-Type\": \"application/json\"}\n\ncreated = requests.post(f\"{BASE}/images/generations\", headers=HEADERS, timeout=60, json={\n    \"model\": \"qwen-image-3.0\", \"prompt\": \"A bamboo forest at sunrise, slow push-in\",\n}).json()\ntask_id = created[\"data\"][\"id\"]\n\nwhile True:\n    task = requests.get(f\"{BASE}/tasks/{task_id}\", headers=HEADERS, timeout=60).json()[\"data\"]\n    if task[\"status\"] in (\"completed\", \"failed\"):\n        break\n    time.sleep(5)\nprint(task.get(\"cost\"), task[\"result\"][\"images\"][0][\"url\"])",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Quickstart",
+   "title_zh": "Quickstart",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "b9c541c37b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:856232136f5e7867",
+    "t:04234165eb5d4ac6",
+    "t:08db498ffc65e1f9",
+    "t:4f1f970c689e9cdf",
+    "t:79b1ec2b5b19a7a2"
+   ],
+   "mode": "full",
+   "prompt": "Overhead flat lay of a spicy miso ramen bowl with soft boiled egg, nori and scallions, dark ceramic table, chopsticks resting on the rim, natural window light, editorial food photography",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "02-food-overhead-ramen",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": "4:3",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "v2id",
+     "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/prompts.json"
+    },
+    {
+     "source": "v2ja",
+     "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/data/prompts.json"
+    }
+   ]
+  },
+  {
+   "id": "c588d34071",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:577e4369627db091",
+    "t:442543b1b2c74eec",
+    "t:8d30f55a60846094",
+    "t:937aa6ec04547dc4",
+    "t:d10f1f01317f1aec"
+   ],
+   "mode": "full",
+   "prompt": "Macro photograph of a dew covered dandelion seed head against deep black background, focus stacked detail, iridescent droplets, studio lighting",
+   "source": {
+    "id": "hero",
+    "repo": "qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts",
+    "url": "https://github.com/qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "08-macro-botanical-detail",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Alibaba Qwen-Image 3.0 / 2.1",
+   "duration": null,
+   "ratio": "3:2",
+   "category": "其他案例",
+   "also_in": [
+    {
+     "source": "v2id",
+     "url": "https://github.com/yoocjl5x6-i7gc/qwen-image-2-prompts-id/blob/main/prompts.json"
+    },
+    {
+     "source": "v2ja",
+     "url": "https://github.com/apimartcz9/qwen-image-2.0-prompts-ja/blob/main/data/prompts.json"
+    },
+    {
+     "source": "v2ko",
+     "url": "https://github.com/apimartd/qwen-image-2.0-prompts-ko/blob/main/data/prompts.json"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+# Upstream sources for the Alibaba Qwen-Image 3.0 / 2.1 prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: auto = universal structure detector
+
+- id: hero
+  repo: qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 85-star Qwen-Image 3.0 prompts
+
+- id: v2ko
+  repo: apimartd/qwen-image-2.0-prompts-ko
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Qwen-Image 2.0 tested recipes (KO)
+
+- id: v2ja
+  repo: apimartcz9/qwen-image-2.0-prompts-ja
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Qwen-Image 2.0 tested recipes (JA)
+
+- id: v2id
+  repo: yoocjl5x6-i7gc/qwen-image-2-prompts-id
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Qwen-Image 2.0 tested recipes (ID)
